@@ -4,10 +4,16 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>For My Affru ❤️</title>
+
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
 
 <style>
-*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
 
 body{
     min-height:100vh;
@@ -15,12 +21,12 @@ body{
     justify-content:center;
     align-items:center;
     overflow:hidden;
-    background: linear-gradient(135deg, #ff9ec4, #ffc3a0, #fbc2eb, #a6c1ee);
-            background-size: 400% 400%;
-            animation: gradientMove 15s ease infinite;
+    background: linear-gradient(135deg,#ff9ec4,#ffc3a0,#fbc2eb,#a6c1ee);
+    background-size:400% 400%;
+    animation:gradientMove 15s ease infinite;
 }
 
-/* Background Slideshow with Slow Zoom */
+/* Background slideshow */
 .background{
     position:fixed;
     top:0;
@@ -45,180 +51,92 @@ body{
 .background img:nth-child(4){animation-delay:18s,18s;}
 
 @keyframes slideShow{
-    0%{opacity:0;} 
-    8%{opacity:1;} 
-    25%{opacity:1;} 
-    33%{opacity:0;} 
+    0%{opacity:0;}
+    8%{opacity:1;}
+    25%{opacity:1;}
+    33%{opacity:0;}
     100%{opacity:0;}
 }
 
 @keyframes zoomEffect{
-    0%{transform:scale(1);} 
-    25%{transform:scale(1.1);} 
-    100%{transform:scale(1.15);} 
-}
-
-.overlay{
-    position:fixed;
-    top:0;
-    left:0;
-    width:100%;
-    height:100%;
-    background: linear-gradient(135deg, #ff9ec4, #ffc3a0, #fbc2eb, #a6c1ee);
-            background-size: 400% 400%;
-            animation: gradientMove 15s ease infinite;
-    z-index:-2;
-}
-
-/* Sparkle Effect */
-.sparkle{
-    position:fixed;
-    width:4px;
-    height:4px;
-    background: linear-gradient(135deg, #ff9ec4, #ffc3a0, #fbc2eb, #a6c1ee);
-            background-size: 400% 400%;
-            animation: gradientMove 15s ease infinite;
-    border-radius:50%;
-    opacity:0.8;
-    animation: sparkleAnim 2s linear infinite;
-}
-
-@keyframes sparkleAnim{
-    0%{transform:translateY(0);opacity:0;} 
-    50%{opacity:1;} 
-    100%{transform:translateY(-50px);opacity:0;} 
-}
-
-.bg-quote{
-    position:fixed;
-    bottom:30px;
-    width:100%;
-    text-align:center;
-    color:#ffd6e0;
-    font-size:1rem;
-    opacity:0;
-    animation:fadeQuote 6s ease forwards;
-    animation-delay:4s;
-}
-
-@keyframes fadeQuote{
-    from{opacity:0;transform:translateY(20px);} 
-    to{opacity:0.85;transform:translateY(0);} 
+    0%{transform:scale(1);}
+    25%{transform:scale(1.1);}
+    100%{transform:scale(1.15);}
 }
 
 .card{
-    background: linear-gradient(135deg, #ff9ec4, #ffc3a0, #fbc2eb, #a6c1ee);
-            background-size: 400% 400%;
-            animation: gradientMove 15s ease infinite;
+    background:rgba(255,255,255,0.15);
     backdrop-filter:blur(15px);
     padding:50px 35px;
     border-radius:30px;
     text-align:center;
     max-width:650px;
     color:white;
-    box-shadow:0 20px 60px rgba(0,0,0,0.6);
+    box-shadow:0 20px 60px rgba(0,0,0,0.5);
     animation:fadeIn 2s ease;
-    transition:opacity 1s ease, transform 1s ease;
-}
-
-.fade-out{
-    opacity:0;
-    transform:scale(0.95);
 }
 
 h1{
     font-family:'Dancing Script',cursive;
     font-size:3rem;
-    color:#ffccd5;
     margin-bottom:20px;
-}
-
-.cursor{
-    display:inline-block;
-    width:3px;
-    background: linear-gradient(135deg, #ff9ec4, #ffc3a0, #fbc2eb, #a6c1ee);
-            background-size: 400% 400%;
-            animation: gradientMove 15s ease infinite;
-    margin-left:5px;
-    animation:blink 0.8s infinite;
-}
-
-@keyframes blink{
-    0%,50%,100%{opacity:1;} 
-    25%,75%{opacity:0;}
+    color:#fff;
 }
 
 p{
-    font-size:1.15rem;
+    font-size:1.1rem;
     line-height:1.8;
-    margin-bottom:25px;
+    margin-bottom:20px;
 }
 
 .highlight{
-    color:#ff8fab;
+    color:#ff4d6d;
     font-weight:600;
-    font-size:1.4rem;
-    animation:glow 2s ease-in-out infinite alternate;
-}
-
-@keyframes glow{
-    from{text-shadow:0 0 5px #ff8fab;} 
-    to{text-shadow:0 0 20px #ff4d6d, 0 0 30px #ff8fab;}
+    font-size:1.3rem;
 }
 
 .buttons{
     display:flex;
     justify-content:center;
-    gap:25px;
+    gap:20px;
 }
 
 button{
-    padding:14px 30px;
+    padding:14px 28px;
     border:none;
     border-radius:40px;
-    font-size:1.1rem;
+    font-size:1rem;
     cursor:pointer;
     transition:0.3s ease;
 }
 
 .yes{
-    background: linear-gradient(135deg, #ff9ec4, #ffc3a0, #fbc2eb, #a6c1ee);
-            background-size: 400% 400%;
-            animation: gradientMove 15s ease infinite;
+    background:#ff4d6d;
     color:white;
 }
 
-.yes:hover{transform:scale(1.1);}
+.yes:hover{
+    transform:scale(1.1);
+}
 
-.no{background: linear-gradient(135deg, #ff9ec4, #ffc3a0, #fbc2eb, #a6c1ee);
-            background-size: 400% 400%;
-            animation: gradientMove 15s ease infinite;color:#333;}
+.no{
+    background:white;
+    color:#333;
+}
 
 @keyframes fadeIn{
-    from{opacity:0;transform:translateY(30px);} 
-    to{opacity:1;transform:translateY(0);} 
+    from{opacity:0;transform:translateY(30px);}
+    to{opacity:1;transform:translateY(0);}
 }
 
-.heartbeat{
-    display:inline-block;
-    animation:heartbeat 1.5s infinite;
+@keyframes gradientMove{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
 }
-
-@keyframes heartbeat{
-    0%{transform:scale(1);} 
-    25%{transform:scale(1.1);} 
-    40%{transform:scale(1);} 
-    60%{transform:scale(1.15);} 
-    100%{transform:scale(1);} 
-}
-
-@keyframes gradientMove {
-            0% { background-position: 0% 50%; }
-            50% { background-position: 100% 50%; }
-            100% { background-position: 0% 50%; }
-        }
 </style>
 </head>
+
 <body>
 
 <div class="background">
@@ -228,42 +146,27 @@ button{
     <img src="image4.jpg">
 </div>
 
-<div class="overlay"></div>
-
 <div class="card" id="mainCard">
-<h1>
-    <span id="typing"></span><span class="cursor"></span>
-</h1>
+    <h1 id="typing"></h1>
 
-<p>
-Affru, you didn’t just enter my life… you improved it.
-You made me more patient, more caring, and stronger.
-Because of you, I want to become a better man every day.
-</p>
+    <p>
+    Affru, you didn’t just enter my life… you improved it.
+    You made me more patient, more caring, and stronger.
+    </p>
 
-<p>
-No matter where life takes us,
-I will always support your dreams,
-stand beside you with respect,
-and be someone who makes you smile.
-</p>
+    <p class="highlight">
+    Will you be my someone special in life? 💖
+    </p>
 
-<p class="highlight">
-Will you be my someone special in life? 💖
-</p>
-
-<div class="buttons">
-<button class="yes" onclick="yesClicked()">Yes 💍</button>
-<button class="no" onmouseover="moveButton(this)">No 😢</button>
-</div>
+    <div class="buttons">
+        <button class="yes" onclick="yesClicked()">Yes 💍</button>
+        <button class="no" onmouseover="moveButton(this)">No 😢</button>
+    </div>
 </div>
 
-<div class="bg-quote">
-"You are stronger than you think, braver than you feel, and more special than you know." 💕
-</div>
-
-<audio autoplay loop>
-<source src="romantic.mp3" type="audio/mpeg">
+<!-- MUSIC -->
+<audio id="bgMusic" loop>
+    <source src="romantic.mp3" type="audio/mpeg">
 </audio>
 
 <script>
@@ -275,47 +178,32 @@ function typeEffect(){
     if(index < text.length){
         document.getElementById("typing").innerHTML += text.charAt(index);
         index++;
-        setTimeout(typeEffect, 100);
+        setTimeout(typeEffect,100);
     }
 }
 
-window.onload = function(){
+window.addEventListener("load",function(){
     typeEffect();
-    createSparkles();
-};
 
-// Sparkles
-function createSparkles(){
-    for(let i=0;i<40;i++){
-        const sparkle=document.createElement('div');
-        sparkle.classList.add('sparkle');
-        sparkle.style.left=Math.random()*100+'vw';
-        sparkle.style.top=Math.random()*100+'vh';
-        sparkle.style.animationDuration=(Math.random()*2+1)+'s';
-        document.body.appendChild(sparkle);
-    }
-}
+    // Try autoplay
+    const music = document.getElementById("bgMusic");
+    music.play().catch(function(){
+        console.log("Autoplay blocked, waiting for click.");
+    });
+});
+
+// Play music when user interacts
+document.body.addEventListener("click", function(){
+    document.getElementById("bgMusic").play();
+},{ once:true });
 
 function yesClicked(){
-    const card=document.getElementById('mainCard');
-    card.classList.add('fade-out');
-
-    setTimeout(()=>{
-        card.innerHTML=`
-        <h1>She Said YES <span class='heartbeat'>💓</span></h1>
-        <p>
-        Thank you for being in my life Affru.
-        I promise to always respect you,
-        support you, and cheer for your happiness.
-        </p>
-        <p>
-        Keep shining. Keep dreaming.
-        You are brave, capable, and amazing.
-        I’ll always be here — smiling with you. ✨
-        </p>
-        `;
-        card.classList.remove('fade-out');
-    },800);
+    const card=document.getElementById("mainCard");
+    card.innerHTML=`
+    <h1>She Said YES 💓</h1>
+    <p>I promise to respect you, support you and always stand beside you.</p>
+    <p>You are brave, strong and special. ✨</p>
+    `;
 }
 
 function moveButton(btn){
