@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Affru ❤️</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    overflow:hidden;
+    background: linear-gradient(135deg, #ff9ec4, #ffc3a0, #fbc2eb, #a6c1ee);
+            background-size: 400% 400%;
+            animation: gradientMove 15s ease infinite;
+}
+
+/* Background Slideshow with Slow Zoom */
+.background{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    z-index:-3;
+}
+
+.background img{
+    position:absolute;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    opacity:0;
+    animation:slideShow 24s infinite, zoomEffect 24s infinite;
+}
+
+.background img:nth-child(1){animation-delay:0s,0s;}
+.background img:nth-child(2){animation-delay:6s,6s;}
+.background img:nth-child(3){animation-delay:12s,12s;}
+.background img:nth-child(4){animation-delay:18s,18s;}
+
+@keyframes slideShow{
+    0%{opacity:0;} 
+    8%{opacity:1;} 
+    25%{opacity:1;} 
+    33%{opacity:0;} 
+    100%{opacity:0;}
+}
+
+@keyframes zoomEffect{
+    0%{transform:scale(1);} 
+    25%{transform:scale(1.1);} 
+    100%{transform:scale(1.15);} 
+}
+
+.overlay{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background: linear-gradient(135deg, #ff9ec4, #ffc3a0, #fbc2eb, #a6c1ee);
+            background-size: 400% 400%;
+            animation: gradientMove 15s ease infinite;
+    z-index:-2;
+}
+
+/* Sparkle Effect */
+.sparkle{
+    position:fixed;
+    width:4px;
+    height:4px;
+    background: linear-gradient(135deg, #ff9ec4, #ffc3a0, #fbc2eb, #a6c1ee);
+            background-size: 400% 400%;
+            animation: gradientMove 15s ease infinite;
+    border-radius:50%;
+    opacity:0.8;
+    animation: sparkleAnim 2s linear infinite;
+}
+
+@keyframes sparkleAnim{
+    0%{transform:translateY(0);opacity:0;} 
+    50%{opacity:1;} 
+    100%{transform:translateY(-50px);opacity:0;} 
+}
+
+.bg-quote{
+    position:fixed;
+    bottom:30px;
+    width:100%;
+    text-align:center;
+    color:#ffd6e0;
+    font-size:1rem;
+    opacity:0;
+    animation:fadeQuote 6s ease forwards;
+    animation-delay:4s;
+}
+
+@keyframes fadeQuote{
+    from{opacity:0;transform:translateY(20px);} 
+    to{opacity:0.85;transform:translateY(0);} 
+}
+
+.card{
+    background: linear-gradient(135deg, #ff9ec4, #ffc3a0, #fbc2eb, #a6c1ee);
+            background-size: 400% 400%;
+            animation: gradientMove 15s ease infinite;
+    backdrop-filter:blur(15px);
+    padding:50px 35px;
+    border-radius:30px;
+    text-align:center;
+    max-width:650px;
+    color:white;
+    box-shadow:0 20px 60px rgba(0,0,0,0.6);
+    animation:fadeIn 2s ease;
+    transition:opacity 1s ease, transform 1s ease;
+}
+
+.fade-out{
+    opacity:0;
+    transform:scale(0.95);
+}
+
+h1{
+    font-family:'Dancing Script',cursive;
+    font-size:3rem;
+    color:#ffccd5;
+    margin-bottom:20px;
+}
+
+.cursor{
+    display:inline-block;
+    width:3px;
+    background: linear-gradient(135deg, #ff9ec4, #ffc3a0, #fbc2eb, #a6c1ee);
+            background-size: 400% 400%;
+            animation: gradientMove 15s ease infinite;
+    margin-left:5px;
+    animation:blink 0.8s infinite;
+}
+
+@keyframes blink{
+    0%,50%,100%{opacity:1;} 
+    25%,75%{opacity:0;}
+}
+
+p{
+    font-size:1.15rem;
+    line-height:1.8;
+    margin-bottom:25px;
+}
+
+.highlight{
+    color:#ff8fab;
+    font-weight:600;
+    font-size:1.4rem;
+    animation:glow 2s ease-in-out infinite alternate;
+}
+
+@keyframes glow{
+    from{text-shadow:0 0 5px #ff8fab;} 
+    to{text-shadow:0 0 20px #ff4d6d, 0 0 30px #ff8fab;}
+}
+
+.buttons{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+}
+
+button{
+    padding:14px 30px;
+    border:none;
+    border-radius:40px;
+    font-size:1.1rem;
+    cursor:pointer;
+    transition:0.3s ease;
+}
+
+.yes{
+    background: linear-gradient(135deg, #ff9ec4, #ffc3a0, #fbc2eb, #a6c1ee);
+            background-size: 400% 400%;
+            animation: gradientMove 15s ease infinite;
+    color:white;
+}
+
+.yes:hover{transform:scale(1.1);}
+
+.no{background: linear-gradient(135deg, #ff9ec4, #ffc3a0, #fbc2eb, #a6c1ee);
+            background-size: 400% 400%;
+            animation: gradientMove 15s ease infinite;color:#333;}
+
+@keyframes fadeIn{
+    from{opacity:0;transform:translateY(30px);} 
+    to{opacity:1;transform:translateY(0);} 
+}
+
+.heartbeat{
+    display:inline-block;
+    animation:heartbeat 1.5s infinite;
+}
+
+@keyframes heartbeat{
+    0%{transform:scale(1);} 
+    25%{transform:scale(1.1);} 
+    40%{transform:scale(1);} 
+    60%{transform:scale(1.15);} 
+    100%{transform:scale(1);} 
+}
+
+@keyframes gradientMove {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+</style>
+</head>
+<body>
+
+<div class="background">
+    <img src="image1.jpg">
+    <img src="image2.jpg">
+    <img src="image3.jpg">
+    <img src="image4.jpg">
+</div>
+
+<div class="overlay"></div>
+
+<div class="card" id="mainCard">
+<h1>
+    <span id="typing"></span><span class="cursor"></span>
+</h1>
+
+<p>
+Affru, you didn’t just enter my life… you improved it.
+You made me more patient, more caring, and stronger.
+Because of you, I want to become a better man every day.
+</p>
+
+<p>
+No matter where life takes us,
+I will always support your dreams,
+stand beside you with respect,
+and be someone who makes you smile.
+</p>
+
+<p class="highlight">
+Will you be my someone special in life? 💖
+</p>
+
+<div class="buttons">
+<button class="yes" onclick="yesClicked()">Yes 💍</button>
+<button class="no" onmouseover="moveButton(this)">No 😢</button>
+</div>
+</div>
+
+<div class="bg-quote">
+"You are stronger than you think, braver than you feel, and more special than you know." 💕
+</div>
+
+<audio autoplay loop>
+<source src="romantic.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+// Typing Effect
+const text = "My Cute Affru ❤️";
+let index = 0;
+
+function typeEffect(){
+    if(index < text.length){
+        document.getElementById("typing").innerHTML += text.charAt(index);
+        index++;
+        setTimeout(typeEffect, 100);
+    }
+}
+
+window.onload = function(){
+    typeEffect();
+    createSparkles();
+};
+
+// Sparkles
+function createSparkles(){
+    for(let i=0;i<40;i++){
+        const sparkle=document.createElement('div');
+        sparkle.classList.add('sparkle');
+        sparkle.style.left=Math.random()*100+'vw';
+        sparkle.style.top=Math.random()*100+'vh';
+        sparkle.style.animationDuration=(Math.random()*2+1)+'s';
+        document.body.appendChild(sparkle);
+    }
+}
+
+function yesClicked(){
+    const card=document.getElementById('mainCard');
+    card.classList.add('fade-out');
+
+    setTimeout(()=>{
+        card.innerHTML=`
+        <h1>She Said YES <span class='heartbeat'>💓</span></h1>
+        <p>
+        Thank you for being in my life Affru.
+        I promise to always respect you,
+        support you, and cheer for your happiness.
+        </p>
+        <p>
+        Keep shining. Keep dreaming.
+        You are brave, capable, and amazing.
+        I’ll always be here — smiling with you. ✨
+        </p>
+        `;
+        card.classList.remove('fade-out');
+    },800);
+}
+
+function moveButton(btn){
+    btn.style.position='absolute';
+    btn.style.top=Math.random()*80+'%';
+    btn.style.left=Math.random()*80+'%';
+}
+</script>
+
+</body>
+</html>
